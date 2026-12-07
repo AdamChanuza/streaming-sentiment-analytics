@@ -1,0 +1,10 @@
+track,experiment,macro_f1,source_basename,verification
+ML,Word TF-IDF + logistic regression,0.6075035147270709,tuning_gold_v5_tfidf_grid.json,reproduced in the audit
+ML,Character TF-IDF + logistic regression,0.6146526763079401,exp1_char_ngrams_grid.json,reproduced in the audit
+ML,EXP6 VADER and engineered features,0.630897722014096,exp6_vader_feature_summary.txt,archived stage
+ML,EXP9 soft voting with metadata,0.640237,exp9_soft_voting_meta_summary.txt,archived stage
+ML,"EXP16 calibrated stacking, SVD and NRC",0.647678,exp16_stacking_calibrated_svd_nrc_summary.txt,archived stage
+DL,RoBERTa base,0.6792995300036108,dl_baseline_roberta_base_experiment_summary.json,archived stage
+DL,E4 tuned weighted RoBERTa,0.6904185617949392,dl_sprint_e4_tuned_weighted_final_experiment_summary.json,archived stage
+DL,E8 Twitter RoBERTa,0.6973021100553841,dl_round2_e8_cardiffnlp_twitter_roberta_sft_experiment_summary.json,archived stage
+DL,DeBERTa v3,0.17186208072284023,dl_deberta_v3_base_experiment_summary.json,"archived stage, collapsed to one class"

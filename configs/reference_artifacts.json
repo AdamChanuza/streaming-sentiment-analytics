@@ -1,0 +1,42 @@
+[
+  {
+    "path": "dl/final_twitter_roberta_ls005/config.json",
+    "bytes": 964,
+    "sha256": "274efc471bf7ba9150e897e9549d6a6c6fd4e35302fd1e94863ccf9fc4217849"
+  },
+  {
+    "path": "dl/final_twitter_roberta_ls005/model.safetensors",
+    "bytes": 498615876,
+    "sha256": "21637353db9c45d8a8a116db715cde32afcee59159b6210b08c63cf0ac4a1977"
+  },
+  {
+    "path": "dl/final_twitter_roberta_ls005/tokenizer.json",
+    "bytes": 3558745,
+    "sha256": "12ba6d511bc9cd3f6a33f304868a80a26bc8c39e2b29b3c87d3a72ad2e17b593"
+  },
+  {
+    "path": "dl/final_twitter_roberta_ls005/tokenizer_config.json",
+    "bytes": 403,
+    "sha256": "43109c31cc6406a2960e0576a34ccd9f168363cbfc5f95fd29fc6118ffdf6734"
+  },
+  {
+    "path": "ml/amanda_exp20_final/catboost_model.cbm",
+    "bytes": 2038046,
+    "sha256": "37e9e14f7553fccf1881d1a4d25ca08ebb88a6bc6b3e51390c04edb275f47fd3"
+  },
+  {
+    "path": "ml/amanda_exp20_final/fasttext_model.bin",
+    "bytes": 1605508705,
+    "sha256": "ecc7d8e13f6f25eed40dff6e5014fc0bb3b36fe3496fe2dd90e5573283d2031f"
+  },
+  {
+    "path": "ml/amanda_exp20_final/meta_model_logreg.joblib",
+    "bytes": 1279,
+    "sha256": "73a288fdd46397849ae89f461d0480628cde63ec11794b7f2b2dede0a96805af"
+  },
+  {
+    "path": "ml/amanda_exp20_final/sklearn_base_calibrated.joblib",
+    "bytes": 134230493,
+    "sha256": "3f346cf1cf49ad23eea21ee502b08cd2ab9e76d74c8e39c9ac093ffb3ec04e8a"
+  }
+]

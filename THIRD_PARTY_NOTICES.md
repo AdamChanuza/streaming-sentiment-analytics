@@ -1,0 +1,12 @@
+# Sources and distribution conditions
+
+| Component | Source and status |
+| --- | --- |
+| MorganaDL upstream model and tokenizer | CardiffNLP lists CC BY 4.0 for `cardiffnlp/twitter-roberta-base-sentiment-latest`. Credit CardiffNLP and the TimeLMs authors, retain the license and indicate fine-tuning if an authorized derivative is distributed. Record the exact source revision when exporting new weights. [Model card](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest) |
+| The trained artifacts | Rights to distribute thesis-trained weights remain unresolved. The local review copy keeps them under ignored `.local/models/`. The upstream license and library licenses do not settle data-derived restrictions. |
+| NRC emotion lexicon | EmoLex was created by Saif M. Mohammad and Peter Turney at the National Research Council Canada (NRC). The upstream terms permit non-commercial research/educational use, require attribution and restrict redistribution of the data. The NRCLex package license for code is distinct from the lexicon's terms. No NRC data files are packaged here. [NRC Emotion Lexicon](https://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm) |
+| VADER and fastText | VADER publishes MIT terms, as does fastText. The code uses their installed package APIs. [VADER](https://github.com/cjhutto/vaderSentiment), [fastText](https://github.com/facebookresearch/fastText) |
+| Data | Actual comments and user identifiers require separate review. The examples provided here are original synthetic material. Review sections III.E.4 and III.L of the developer policies before distributing research outputs derived from the YouTube API corpus. The repository code, original synthetic inputs, and the synthetic pipeline demo are distinct from the original corpus and corpus-derived research summaries. [YouTube API Developer Policies](https://developers.google.com/youtube/terms/developer-policies) |
+| Python and Spark dependencies | Package metadata lists Apache 2.0 for Spark, Arrow, CatBoost, Transformers, Datasets, Accelerate, SentencePiece, requests and the Google API client, and BSD-3-Clause for pandas, NumPy, joblib, scikit-learn, PyTorch and python-dotenv. Check the installed packages' license and notice files before redistributing binaries, native libraries or environments. |
+
+The author has yet to select a public license for the repository's own source code. Third-party notices document upstream terms.

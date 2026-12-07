@@ -1,0 +1,100 @@
+{
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "gold_class_counts": [
+    306,
+    264,
+    311
+  ],
+  "models": [
+    {
+      "name": "AmandaML EXP20",
+      "evidence": "archived 5-fold reevaluation",
+      "confusion_matrix": [
+        [
+          219,
+          58,
+          29
+        ],
+        [
+          54,
+          162,
+          48
+        ],
+        [
+          33,
+          50,
+          228
+        ]
+      ],
+      "fold_macro_f1": [
+        0.6761680504111803,
+        0.665098112735908,
+        0.6849327956989247,
+        0.6958534946236559,
+        0.7122491764001198
+      ],
+      "reported_macro_f1": 0.6875625292677507,
+      "reported_statistic": "pooled confusion matrix from the archived reevaluation"
+    },
+    {
+      "name": "MorganaDL E11",
+      "evidence": "archived research run",
+      "confusion_matrix": [
+        [
+          218,
+          54,
+          34
+        ],
+        [
+          63,
+          150,
+          51
+        ],
+        [
+          22,
+          28,
+          261
+        ]
+      ],
+      "fold_macro_f1": [
+        0.7085190371262858,
+        0.712000890153564,
+        0.6950238797583931
+      ],
+      "reported_macro_f1": 0.7051812690127477,
+      "reported_statistic": "mean of 3 validation folds"
+    },
+    {
+      "name": "MorganaDL deployment rerun",
+      "evidence": "archived deployment-configuration run",
+      "confusion_matrix": [
+        [
+          216,
+          53,
+          37
+        ],
+        [
+          61,
+          148,
+          55
+        ],
+        [
+          23,
+          27,
+          261
+        ]
+      ],
+      "fold_macro_f1": [
+        0.7055032517611256,
+        0.7089316813454745,
+        0.6860113997302354
+      ],
+      "reported_macro_f1": 0.7001487776122785,
+      "reported_statistic": "mean of 3 validation folds"
+    }
+  ]
+}

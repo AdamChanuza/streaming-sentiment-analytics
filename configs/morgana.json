@@ -1,0 +1,17 @@
+{
+  "model_name": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "epochs": 4,
+  "lr": 0.000015,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.06,
+  "train_batch": 8,
+  "eval_batch": 16,
+  "grad_accum": 2,
+  "max_len": 256,
+  "patience": 2,
+  "n_splits": 3,
+  "seed": 42,
+  "loss_type": "weighted_ce",
+  "label_smoothing": 0.05,
+  "use_safetensors": true
+}

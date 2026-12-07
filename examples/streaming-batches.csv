@@ -1,0 +1,5 @@
+model_name,inference_mode,batch_id,input_records,output_records,num_partitions
+AmandaML,,0,4,4,1
+AmandaML,,1,4,4,1
+MorganaDL,driver_safe,0,4,4,1
+MorganaDL,driver_safe,1,4,4,1

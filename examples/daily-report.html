@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Daily Sentiment Report - 2025-11-02 to 2025-11-03</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 32px; color: #1f2937; background: #f8fafc; }
+    h1, h2 { margin-bottom: 8px; }
+    .meta { margin-bottom: 24px; color: #4b5563; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 28px; }
+    .card { background: white; border: 1px solid #e5e7eb; border-radius: 14px; padding: 20px; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06); }
+    .pie { width: 240px; height: 240px; display: block; margin: 8px auto 16px; }
+    .stats { list-style: none; padding: 0; margin: 0; }
+    .stats li { margin: 8px 0; display: flex; align-items: center; gap: 10px; }
+    .swatch { display: inline-block; width: 14px; height: 14px; border-radius: 3px; }
+    .comparison { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; }
+    .comparison th, .comparison td { border: 1px solid #e5e7eb; padding: 12px 14px; text-align: left; }
+    .comparison thead { background: #eef2ff; }
+  </style>
+</head>
+<body>
+  <h1>Daily Sentiment Report - 2025-11-02 to 2025-11-03</h1>
+  <div class="meta">
+    <div><strong>Synthetic demonstration</strong> · Eight unlabeled example comments</div>
+    <div>Analysed range: 2025-11-02 to 2025-11-03 (2 day(s))</div>
+    <div>Input comments analysed: 8</div>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>AmandaML</h2>
+      <div>Model family: Machine Learning</div>
+      <div>Total comments: 8</div>
+      <svg viewBox="0 0 240 240" class="pie" id="amanda-pie"><path d="M 120.00 120.00 L 120.00 30.00 A 90.00 90.00 0 1 1 30.00 120.00 Z" fill="#d9534f" stroke="#ffffff" stroke-width="1"></path><path d="M 120.00 120.00 L 30.00 120.00 A 90.00 90.00 0 0 1 56.36 56.36 Z" fill="#f0ad4e" stroke="#ffffff" stroke-width="1"></path><path d="M 120.00 120.00 L 56.36 56.36 A 90.00 90.00 0 0 1 120.00 30.00 Z" fill="#5cb85c" stroke="#ffffff" stroke-width="1"></path></svg>
+      <ul class="stats"><li><span class="swatch" style="background:#d9534f"></span>Negative: 6 (75.0%)</li><li><span class="swatch" style="background:#f0ad4e"></span>Neutral: 1 (12.5%)</li><li><span class="swatch" style="background:#5cb85c"></span>Positive: 1 (12.5%)</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>MorganaDL</h2>
+      <div>Model family: Deep Learning</div>
+      <div>Total comments: 8</div>
+      <svg viewBox="0 0 240 240" class="pie" id="dl-pie"><path d="M 120.00 120.00 L 120.00 30.00 A 90.00 90.00 0 0 1 183.64 183.64 Z" fill="#d9534f" stroke="#ffffff" stroke-width="1"></path><path d="M 120.00 120.00 L 183.64 183.64 A 90.00 90.00 0 1 1 120.00 30.00 Z" fill="#f0ad4e" stroke="#ffffff" stroke-width="1"></path></svg>
+      <ul class="stats"><li><span class="swatch" style="background:#d9534f"></span>Negative: 3 (37.5%)</li><li><span class="swatch" style="background:#f0ad4e"></span>Neutral: 5 (62.5%)</li><li><span class="swatch" style="background:#5cb85c"></span>Positive: 0 (0.0%)</li></ul>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>AmandaML vs MorganaDL comparison</h2>
+    <table class="comparison"><thead><tr><th>Model</th><th>Comments</th><th>Negative</th><th>Neutral</th><th>Positive</th></tr></thead><tbody><tr><td>AmandaML - Machine Learning</td><td>8</td><td>6 (75.0%)</td><td>1 (12.5%)</td><td>1 (12.5%)</td></tr><tr><td>MorganaDL - Deep Learning</td><td>8</td><td>3 (37.5%)</td><td>5 (62.5%)</td><td>0 (0.0%)</td></tr></tbody></table>
+  </section>
+</body>
+</html>
